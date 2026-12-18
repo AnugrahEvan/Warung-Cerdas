@@ -1,0 +1,1582 @@
+
+/* ==========================================
+   WARUNG CERDAS
+   Premium Responsive Website
+   Desktop, Tablet & Mobile
+========================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+/* ==========================================
+   DESIGN SYSTEM
+========================================== */
+
+:root {
+    --green: #245c42;
+    --green-dark: #183d2d;
+    --green-light: #eaf2ec;
+
+    --background: #f8f9f6;
+    --white: #ffffff;
+
+    --text: #252b27;
+    --muted: #858d86;
+    --border: #e7ebe5;
+
+    --shadow-sm: 0 3px 12px rgba(25,55,35,.04);
+    --shadow-md: 0 10px 30px rgba(25,55,35,.08);
+
+    --ease: cubic-bezier(.22,1,.36,1);
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.navbar {
+    max-width: 1200px;
+    min-height: 72px;
+
+    margin: auto;
+    padding: 12px 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--green-dark);
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.logo img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+.search {
+    display: flex;
+    align-items: center;
+
+    width: min(450px,100%);
+    height: 44px;
+
+    padding: 0 14px;
+
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    transition: .25s ease;
+}
+
+.search:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(36,92,66,.08);
+}
+
+.search input {
+    width: 100%;
+    height: 100%;
+
+    padding-left: 10px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 13px;
+    color: var(--text);
+}
+
+.search input::placeholder {
+    color: #a0a69f;
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    transition: color .2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.cart-nav {
+    padding: 11px 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--green);
+    color: white;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: .25s var(--ease);
+}
+
+.cart-nav:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.cart-nav:active {
+    transform: scale(.96);
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    background: #edf2eb;
+    overflow: hidden;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 24px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    color: var(--green);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    margin-top: 15px;
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(36px,5vw,55px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+
+    color: var(--green-dark);
+}
+
+.hero h1 span {
+    color: #64836d;
+}
+
+.hero p {
+    max-width: 450px;
+    margin-top: 16px;
+
+    color: #68746b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-top: 25px;
+    padding: 14px 19px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--green);
+    color: white;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .25s var(--ease);
+}
+
+.primary-btn:hover {
+    background: var(--green-dark);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.primary-btn:active {
+    transform: scale(.96);
+}
+
+.hero-image {
+    min-height: 300px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(0deg,rgba(0,0,0,.05),transparent),
+        url("images/bg-warung.jpg") center/cover no-repeat;
+
+    animation:
+        heroEnter .9s var(--ease) .12s both,
+        heroFloat 6s ease-in-out 1.2s infinite;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 24px;
+}
+
+.section-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 27px;
+    letter-spacing: -.8px;
+}
+
+.section-header p {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.section-label {
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+/* ==========================================
+   FILTER PRODUK
+========================================== */
+
+.filters {
+    display: flex;
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-btn {
+    flex-shrink: 0;
+
+    padding: 10px 15px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    background: white;
+    color: #59645b;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: .2s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.filter-btn.active {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+}
+
+/* ==========================================
+   PRODUCT GRID
+========================================== */
+
+#productList,
+#daftarProduk,
+.products {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 17px;
+}
+
+/* ==========================================
+   PRODUCT CARD
+   Sesuai JavaScript asli: .product-card
+========================================== */
+
+.product-card {
+    min-width: 0;
+    padding: 10px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    opacity: 0;
+    transform: translateY(22px);
+
+    transition:
+        opacity .65s var(--ease),
+        transform .65s var(--ease),
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.product-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #cbdacb;
+    box-shadow: 0 15px 35px rgba(28,65,42,.09);
+}
+
+/* GAMBAR PRODUK */
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1/1;
+
+    object-fit: contain;
+
+    padding: 8px;
+
+    background: #f4f6f2;
+    border-radius: 8px;
+
+    transition: transform .55s var(--ease);
+}
+
+.product-card:hover img {
+    transform: scale(1.06);
+}
+
+/* NAMA PRODUK */
+
+.product-card h3 {
+    margin-top: 11px;
+
+    min-height: 38px;
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* HARGA */
+
+.product-card .price {
+    margin-top: 7px;
+
+    color: var(--green);
+
+    font-size: 16px;
+    font-weight: 800;
+}
+
+/* TOMBOL KERANJANG */
+
+.add-btn {
+    width: 100%;
+    min-height: 39px;
+
+    margin-top: 12px;
+    padding: 9px;
+
+    border: 1px solid var(--green);
+    border-radius: 8px;
+
+    background: white;
+    color: var(--green);
+
+    font-size: 12px;
+    font-weight: 800;
+
+    transition: .25s var(--ease);
+}
+
+.add-btn:hover {
+    background: var(--green);
+    color: white;
+    box-shadow: 0 5px 14px rgba(36,92,66,.13);
+}
+
+.add-btn:active {
+    transform: scale(.96);
+}
+
+.add-btn.added {
+    background: var(--green);
+    color: white;
+}
+
+/* ==========================================
+   CART MODAL
+   Sesuai JavaScript asli: #cartModal
+========================================== */
+
+#cartModal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+
+    display: none;
+
+    overflow-y: auto;
+
+    background: rgba(15,30,20,.48);
+    backdrop-filter: blur(3px);
+
+    animation: modalFade .25s ease both;
+}
+
+#cartModal > div {
+    width: min(430px,calc(100% - 30px));
+
+    margin: 5vh auto;
+    padding: 24px;
+
+    background: white;
+    border-radius: 14px;
+
+    box-shadow: var(--shadow-md);
+
+    animation: modalEnter .4s var(--ease) both;
+}
+
+#cartModal h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 21px;
+}
+
+#cartItems {
+    margin-top: 18px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.cart-item strong {
+    font-size: 13px;
+}
+
+.cart-item > div:first-child {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.cart-controls button {
+    min-width: 29px;
+    min-height: 29px;
+
+    padding: 4px 7px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--green-light);
+    color: var(--green);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: .2s ease;
+}
+
+.cart-controls button:hover {
+    background: var(--green);
+    color: white;
+}
+
+.cart-controls span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#cartTotal {
+    color: var(--green);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   CART BUTTONS
+========================================== */
+
+#cartModal button {
+    transition: .2s ease;
+}
+
+#cartModal button:active {
+    transform: scale(.96);
+}
+
+#cartModal button.checkout-btn,
+.checkout-btn {
+    width: 100%;
+    min-height: 45px;
+
+    margin-top: 10px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--green);
+    color: white;
+
+    font-weight: 700;
+}
+
+.checkout-btn:hover {
+    background: var(--green-dark);
+}
+
+/* ==========================================
+   QRIS MODAL
+========================================== */
+
+#qrisModal {
+    position: fixed;
+    inset: 0;
+
+    z-index: 300;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 18px;
+
+    background: rgba(0,0,0,.5);
+    backdrop-filter: blur(4px);
+}
+
+#qrisModal > div {
+    width: 380px;
+    max-width: 100%;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    background: white;
+    text-align: center;
+
+    animation: modalEnter .4s var(--ease) both;
+}
+
+#qrisModal img {
+    width: 220px;
+    height: 220px;
+
+    margin: 15px auto;
+
+    object-fit: contain;
+}
+
+#qrisModal h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 20px;
+}
+
+#qrisModal p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#qrisTotal {
+    display: block;
+    margin-top: 10px;
+
+    color: var(--green);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+    padding: 30px 24px;
+
+    background: var(--green-dark);
+    color: white;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    font-size: 12px;
+}
+
+.footer p {
+    margin-top: 6px;
+    color: #bdcfc1;
+}
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+.mobile-nav {
+    display: none;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes heroEnter {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroFloat {
+    0%,100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -8px;
+    }
+}
+
+@keyframes modalFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes modalEnter {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes cartPop {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.cart-pop {
+    animation: cartPop .4s var(--ease);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .products,
+    #productList,
+    #daftarProduk {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+
+    .hero-inner {
+        gap: 25px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding-bottom: calc(70px + env(safe-area-inset-bottom));
+    }
+
+    .navbar {
+        padding: 10px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .logo img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .search {
+        order: 2;
+        width: 100%;
+        height: 43px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    /* HERO */
+
+    .hero-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 30px 17px 22px;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        letter-spacing: -1.4px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .hero-image {
+        min-height: 155px;
+        border-radius: 11px;
+    }
+
+    .primary-btn {
+        padding: 13px 16px;
+        font-size: 12px;
+    }
+
+    /* CONTENT */
+
+    .container {
+        padding: 32px 15px;
+    }
+
+    .section-header {
+        margin-bottom: 20px;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header p {
+        font-size: 11px;
+    }
+
+    /* FILTER */
+
+    .filters {
+        gap: 7px;
+        margin-bottom: 17px;
+    }
+
+    .filter-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    /* PRODUCTS */
+
+    .products,
+    #productList,
+    #daftarProduk {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 10px;
+    }
+
+    .product-card {
+        padding: 8px;
+        border-radius: 10px;
+    }
+
+    .product-card h3 {
+        font-size: 11px;
+        min-height: 34px;
+    }
+
+    .product-card .price {
+        font-size: 14px;
+    }
+
+    .add-btn {
+        min-height: 36px;
+        font-size: 11px;
+    }
+
+    /* CART */
+
+    #cartModal {
+        display: none;
+        padding-top: 12vh;
+    }
+
+    #cartModal > div {
+        width: 100%;
+        min-height: 75vh;
+
+        margin: 0;
+        padding: 20px 16px;
+
+        border-radius: 17px 17px 0 0;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+    }
+
+    .cart-controls {
+        flex-wrap: wrap;
+    }
+
+    /* QRIS */
+
+    #qrisModal > div {
+        padding: 20px;
+    }
+
+    #qrisModal img {
+        width: 190px;
+        height: 190px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 25px 17px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+    }
+
+    /* MOBILE NAV */
+
+    .mobile-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+        z-index: 150;
+
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+
+        padding:
+            8px 8px
+            calc(8px + env(safe-area-inset-bottom));
+
+        background: rgba(255,255,255,.97);
+        border-top: 1px solid var(--border);
+
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+
+    .mobile-nav button,
+    .mobile-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+
+        border: none;
+        background: none;
+
+        color: var(--muted);
+        font-size: 19px;
+
+        transition: .2s ease;
+    }
+
+    .mobile-nav small {
+        font-size: 9px;
+        font-weight: 600;
+    }
+
+    .mobile-nav .active {
+        color: var(--green);
+    }
+
+    .mobile-nav button:active,
+    .mobile-nav a:active {
+        transform: scale(.9);
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .section-header h2 {
+        font-size: 20px;
+    }
+
+    .product-card {
+        padding: 7px;
+    }
+
+    .product-card h3 {
+        font-size: 10px;
+    }
+
+    .product-card .price {
+        font-size: 13px;
+    }
+
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width: 1400px) {
+
+    .hero-inner,
+    .container,
+    .navbar {
+        max-width: 1280px;
+    }
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgba(36,92,66,.4);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .product-card {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+/* =========================================
+   ANIMATION EFFECTS — WARUNG CERDAS
+========================================= */
+
+/* Hero entrance */
+.hero-inner {
+    animation: heroEntrance 0.8s ease both;
+}
+
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hero image floating */
+.hero-image {
+    animation: heroFloat 5s ease-in-out infinite;
+    box-shadow: 0 15px 40px rgba(36, 92, 66, 0.10);
+}
+
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+/* Product entrance */
+.product {
+    animation: productEntrance 0.55s ease both;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.product:nth-child(1) { animation-delay: 0.04s; }
+.product:nth-child(2) { animation-delay: 0.08s; }
+.product:nth-child(3) { animation-delay: 0.12s; }
+.product:nth-child(4) { animation-delay: 0.16s; }
+.product:nth-child(5) { animation-delay: 0.20s; }
+.product:nth-child(6) { animation-delay: 0.24s; }
+.product:nth-child(7) { animation-delay: 0.28s; }
+.product:nth-child(8) { animation-delay: 0.32s; }
+
+@keyframes productEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Product hover */
+.product:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(36, 92, 66, 0.10);
+    border-color: #b9d2bd;
+}
+
+.product-image img {
+    transition: transform 0.4s ease;
+}
+
+.product:hover .product-image img {
+    transform: scale(1.06);
+}
+
+/* Button effects */
+.primary-btn,
+.add-btn,
+.cart-nav,
+.checkout-btn,
+.filter-btn {
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.primary-btn:hover,
+.cart-nav:hover,
+.checkout-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(36, 92, 66, 0.18);
+}
+
+.add-btn:active,
+.primary-btn:active,
+.checkout-btn:active,
+.cart-nav:active {
+    transform: scale(0.97);
+}
+
+/* Filter animation */
+.filter-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--green);
+}
+
+.filter-btn.active {
+    box-shadow: 0 4px 12px rgba(36, 92, 66, 0.12);
+}
+
+/* Cart animation */
+.cart-panel {
+    will-change: transform;
+}
+
+.cart-item {
+    animation: cartItemEntrance 0.3s ease both;
+}
+
+@keyframes cartItemEntrance {
+    from {
+        opacity: 0;
+        transform: translateX(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* QRIS modal */
+.qris-box {
+    animation: modalEntrance 0.3s ease both;
+}
+
+@keyframes modalEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Toast notification */
+.toast.show {
+    animation: toastEntrance 0.3s ease both;
+}
+
+@keyframes toastEntrance {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 15px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* Search focus */
+.search {
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.search:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(36, 92, 66, 0.08);
+}
+
+/* Smooth mobile navigation */
+.mobile-nav a,
+.mobile-nav button {
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.mobile-nav a:active,
+.mobile-nav button:active {
+    transform: scale(0.9);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .hero-image {
+        animation: none;
+    }
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+    .hero-image {
+        animation-duration: 6s;
+    }
+
+    .product:hover {
+        transform: none;
+    }
+
+    .product:hover .product-image img {
+        transform: none;
+    }
+}
+
+/* =========================================
+   HAND-DRAWN SCRIBBLE — WARUNG CERDAS
+========================================= */
+
+.logo-text {
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+}
+
+/* Coretan utama */
+.logo-text::after {
+    content: "";
+    position: absolute;
+    left: -2%;
+    bottom: -5px;
+    width: 104%;
+    height: 7px;
+
+    border-bottom: 3px solid #6b9b73;
+    border-radius: 50% 35% 45% 30%;
+
+    transform: scaleX(0) rotate(-2deg);
+    transform-origin: left center;
+
+    animation: drawScribble 0.8s ease-out 0.4s forwards;
+}
+
+/* Coretan kedua */
+.logo-text::before {
+    content: "";
+    position: absolute;
+    left: 15%;
+    bottom: -3px;
+    width: 65%;
+    height: 5px;
+
+    border-bottom: 1.5px solid #a4c5a4;
+    border-radius: 50%;
+
+    transform: scaleX(0) rotate(1deg);
+    transform-origin: left center;
+
+    animation: drawScribble 0.6s ease-out 0.9s forwards;
+}
+
+@keyframes drawScribble {
+    from {
+        transform: scaleX(0) rotate(-2deg);
+    }
+    to {
+        transform: scaleX(1) rotate(-2deg);
+    }
+}
+
+/* Efek saat logo disentuh */
+.logo:hover .logo-text::after {
+    border-color: #245c42;
+    animation: scribbleHover 0.45s ease forwards;
+}
+
+@keyframes scribbleHover {
+    from {
+        transform: scaleX(0) rotate(-2deg);
+    }
+    to {
+        transform: scaleX(1) rotate(-2deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo-text::before,
+    .logo-text::after {
+        animation: none;
+        transform: scaleX(1) rotate(-2deg);
+    }
+}
+
+/* ==========================================
+   VARIAN RASA PRODUK
+========================================== */
+
+.product-variants {
+    margin: 14px 0;
+}
+
+.variant-label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #555f57;
+}
+
+.variant-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.variant-option {
+    padding: 7px 11px;
+    border: 1px solid #dce3dc;
+    border-radius: 8px;
+    background: #fff;
+    color: #4d594f;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.variant-option:hover {
+    border-color: #39865b;
+    color: #287347;
+}
+
+.variant-option.active {
+    background: #e7f4e9;
+    border-color: #39865b;
+    color: #287347;
+    box-shadow: 0 0 0 2px rgba(57, 134, 91, .08);
+}
+
+@media (max-width: 480px) {
+    .variant-options {
+        gap: 6px;
+    }
+
+    .variant-option {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+}
+
+/* ==========================================
+   VARIAN RASA JASJUS
+========================================== */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.product-variants {
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.variant-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #858d86;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.variant-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.variant-option {
+    padding: 7px 9px;
+    border: 1px solid #e8ebe5;
+    border-radius: 7px;
+    background: #fff;
+    color: #59645b;
+    font-size: 10px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.variant-option:hover,
+.variant-option.active {
+    background: #eaf2ec;
+    border-color: #245c42;
+    color: #245c42;
+}
+
+@media(max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .variant-options {
+        gap: 5px;
+    }
+
+    .variant-option {
+        padding: 6px 7px;
+        font-size: 9px;
+    }
+}
+
+/* ==========================================
+   INFORMASI STOK PRODUK
+========================================== */
+
+.stock-info {
+    margin: 8px 0 12px;
+    font-size: 12px;
+    color: #858d86;
+}
+
+.stock-info strong {
+    color: #245c42;
+    font-weight: 700;
+}
+
+.stock-info.stock-empty {
+    color: #d14b4b;
+    font-weight: 700;
+}
+
+.add-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background: #9ca59e;
+}
+
+
